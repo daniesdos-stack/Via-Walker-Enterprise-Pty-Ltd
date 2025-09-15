@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Via Walker Consulting — Profile</title>
+  <meta name="description" content="Via Walker Consulting — Accounting & HR consulting. View company profile and services." />
+  <style>
+    :root{--accent:#0f62fe;--muted:#6b7280;background:#f8fafc;color:#0f1724}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,sans-serif;margin:0;line-height:1.5;background:linear-gradient(180deg,#fbfdff,white)}
+    header{background:white;box-shadow:0 2px 8px rgba(12,15,20,0.06);position:sticky;top:0;z-index:20}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:48px;height:48px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav{margin-left:auto}
+    nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+    .hero{display:flex;gap:32px;align-items:center;padding:48px 0}
+    .hero .copy{flex:1}
+    h1{font-size:28px;margin:0 0 8px}
+    p.lead{color:var(--muted);margin:0 0 16px}
+    .cta{display:inline-block;background:var(--accent);color:white;padding:10px 16px;border-radius:8px;text-decoration:none}
+    .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+    .card{background:white;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(12,15,20,0.04)}
+    .services li{margin:8px 0}
+    footer{padding:32px 0;color:var(--muted)}
+    .pdf-viewer{height:520px;border-radius:8px;overflow:hidden;background:white;box-shadow:0 6px 18px rgba(12,15,20,0.05)}
+    .contact-grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    .muted{color:var(--muted)}
+    @media(max-width:820px){.hero{flex-direction:column}.contact-grid{grid-template-columns:1fr}.pdf-viewer{height:420px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center">
+      <div class="brand">
+        <div class="logo">VW</div>
+        <div>
+          <div style="font-weight:700">Via Walker Consulting</div>
+          <div style="font-size:12px;color:var(--muted)">Accounting • HR • Management</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#profile">Profile (PDF)</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="copy">
+        <h1>Accounting & HR consulting for South African businesses</h1>
+        <p class="lead">Practical, cost-effective accounting, payroll, tax and HR support — from bookkeeping to company secretarial services. Based in Bloemfontein and serving businesses across South Africa.</p>
+        <a class="cta" href="#profile">View Company Profile (PDF)</a>
+
+        <div class="card-grid">
+          <div class="card">
+            <h3 style="margin-top:0">Our Approach</h3>
+            <p class="muted">Partnership-focused: we learn your business, then recommend and implement tailored solutions.</p>
+          </div>
+
+          <div class="card">
+            <h3 style="margin-top:0">Values</h3>
+            <p class="muted">Professionalism, integrity and respect guide every engagement.</p>
+          </div>
+
+          <div class="card">
+            <h3 style="margin-top:0">Locations</h3>
+            <p class="muted">Head office: Bloemfontein, Free State — available for remote and on-site projects.</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="width:380px">
+        <div class="card" style="padding:18px">
+          <h4 style="margin:0 0 8px">Quick Contacts</h4>
+          <div class="muted">Call: 081 765 4796 | 083 994 9411</div>
+          <div class="muted">Email: viawalkerptyltd@gmail.com</div>
+          <div style="margin-top:12px"><a class="cta" href="#contact">Get in touch</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Services</h2>
+      <div class="card-grid" style="margin-top:12px">
+        <div class="card">
+          <h3>Accounting & Bookkeeping</h3>
+          <ul class="services muted">
+            <li>Monthly, Bi-monthly and Annual bookkeeping</li>
+            <li>Management reports & financial statements</li>
+            <li>Invoicing & records management</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Tax & Compliance</h3>
+          <ul class="services muted">
+            <li>E-filing — VAT, PAYE, company & individual tax</li>
+            <li>SARS monthly submissions</li>
+            <li>Company secretarial (CIPC) services</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Payroll & HR</h3>
+          <ul class="services muted">
+            <li>Monthly payslips, statutory returns</li>
+            <li>UIF/COID registrations & claims</li>
+            <li>Recruitment, performance management, job descriptions</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="profile" style="margin-top:28px">
+      <h2>Company Profile (PDF)</h2>
+      <div style="margin-top:12px;display:grid;grid-template-columns:1fr;gap:12px">
+        <!-- The PDF file should sit next to the HTML file. The filename below matches the uploaded PDF. -->
+        <div class="pdf-viewer">
+          <iframe src="./Via Walker Profile 2022 (P).pdf" title="Via Walker Profile 2022" width="100%" height="100%" style="border:0"></iframe>
+        </div>
+        <div class="muted">If the PDF doesn't load in the viewer, <a href="./Via Walker Profile 2022 (P).pdf" download>download the profile (PDF)</a>.</div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h2>Contact</h2>
+      <div class="contact-grid" style="margin-top:12px">
+        <div>
+          <p class="muted">For enquiries, proposals or to request a tailored quote, contact us:</p>
+          <p style="margin:8px 0"><strong>Phone:</strong> 081 765 4796 / 083 994 9411</p>
+          <p style="margin:8px 0"><strong>Email:</strong> <a href="mailto:viawalkerptyltd@gmail.com">viawalkerptyltd@gmail.com</a></p>
+          <p style="margin:8px 0"><strong>Address:</strong><br>57128 JB Mafora Block 1, Rocklands, Bloemfontein, 9323</p>
+
+          <h4 style="margin-top:18px">Clients & Partners</h4>
+          <p class="muted">We work with a range of companies across industries — available on request.</p>
+        </div>
+
+        <div>
+          <div class="card" style="padding:12px">
+            <h4 style="margin-top:0">Send a message</h4>
+            <form action="#" onsubmit="event.preventDefault();alert('Form submission is demo-only. Email viawalkerptyltd@gmail.com to get in touch.');">
+              <label style="display:block;margin-top:8px">Your name<input required style="width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid #e6e9ef"/></label>
+              <label style="display:block;margin-top:8px">Your email<input type="email" required style="width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid #e6e9ef"/></label>
+              <label style="display:block;margin-top:8px">Message<textarea required style="width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid #e6e9ef;min-height:100px"></textarea></label>
+              <div style="margin-top:12px"><button class="cta" type="submit">Send message</button></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer style="margin-top:36px;background:white;border-top:1px solid #f1f5f9">
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between">
+      <div style="font-size:14px">© Via Walker Consulting</div>
+      <div class="muted">Reg no: 2016/274628/07 • Tax ref: IT - 9885226168</div>
+    </div>
+  </footer>
+
+  <script>
+    // Simple mobile nav anchor behaviour (no external libs required)
+    document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{if(window.innerWidth<820)window.scrollBy({top:-70,behavior:'smooth'})}));
+  </script>
+</body>
+</html>
